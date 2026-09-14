@@ -15,7 +15,7 @@ There should be whitespace between paragraphs. We recommend including a README, 
 
 <!--<img style="position:absolute; LEFT:78% " width="205" height="308" src="./goodpic.jpg"> -->
 <img align="right" src="./dp4.png" style="max-width:30%; border-radius:5%; padding-left: 20px;">
-I am a Physics PhD student at Stanford University advised by Kent Irwin. My main interest is applying the methods of quantum metrology to enhance searches for axion dark matter and other precision measurements. 
+I am a Physics PhD student at Stanford University advised by Kent Irwin. My main interest is applying the methods of quantum metrology to enhance searches for axion dark matter.
 
 My focus is on understanding and manipulating noise in superconducting quantum systems, and exploring the applications of noise 
 in intelligence through diffusion models. In this, I am generously supported by the [Quad Fellowship](https://www.quadfellowship.org/). 
