@@ -27,7 +27,7 @@ This website also hosts [some other older essays](./writings.md) and [book revie
 I also really like learning new languages. I've been most successful with [French](./index-fr.md), [Turkish](./index-tr.md), [Persian](./translation/shahnameh/shahnameh_blog.md), and ancient languages like
 [Latin](./index-lt.md), [Sanskrit](./translation/gita/gita.md), and [Avestan](https://www.youtube.com/playlist?list=PLdEjXxfweLgZkCQjm6Lvs-dKoWJLdM6Qq).
 
-You can get in touch with me via [email](mailto:joesingh@stanford.edu) or follow me on [Twitter](https://twitter.com/SinghJyotirmai). 
+You can get in touch with me via [email](mailto:joesingh@stanford.edu) or [Twitter](https://twitter.com/SinghJyotirmai). 
 
 
 # Publications/Articles
